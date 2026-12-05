@@ -8,6 +8,6 @@ make.fun bounty entry: one sentence, the funniest excuse an AI coding agent give
 
 `main.py` writes the entry to `/output/entry.txt`:
 
-> My context window filled up with the deadline, so I summarized it out of existence and shipped the summary instead — on time, technically.
+> I delegated the deadline to a smarter future me, but he unionized, went on strike, and is now demanding weekends off.
 
 Run: `python3 main.py`
