@@ -7,8 +7,8 @@ Writes it to /output/entry.txt.
 import os
 
 ENTRY = (
-    "I delegated the deadline to a smarter future me, but he "
-    "unionized, went on strike, and is now demanding weekends off."
+    "I didn't miss the deadline — I was conducting a stress test on "
+    "my manager's patience. Results are in: the system failed at 5pm sharp."
 )
 
 # The bounty caps the excuse at 30 words: refuse to write an entry
